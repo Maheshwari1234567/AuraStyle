@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraStyle</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>👗 AuraStyle</h1>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>Total Products</h3>
+            <h2 id="totalProducts">30</h2>
+        </div>
+
+        <div class="card">
+            <h3>Matched Items</h3>
+            <h2 id="matchedItems">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Best Match</h3>
+            <h2 id="bestMatch">0%</h2>
+        </div>
+
+        <div class="card">
+            <h3>AI Model</h3>
+            <h2>CLIP</h2>
+        </div>
+
+    </div>
+
+    <input
+        type="text"
+        id="styleText"
+        placeholder="Enter Fashion Style">
+
+    <input
+        type="file"
+        id="styleImage">
+
+    <button onclick="matchStyle()">
+        Match Style
+    </button>
+
+    <div id="preview"></div>
+
+    <h2 id="result"></h2>
+
+</div>
+<h2>Featured Products</h2>
+
+<div id="productList" class="product-grid">
+
+</div>
+
+<h2>Top Matching Products</h2>
+
+<div id="matchProducts" class="product-grid">
+
+</div>
+
+<script src="/static/script.js"></script>
+<img src="/static/images/${product.image}">
+
+</body>
+</html>
